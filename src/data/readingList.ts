@@ -1,0 +1,342 @@
+// ============================================================================
+// READING LIST - Books, documentaries, and courses
+// ============================================================================
+
+import type { ReadingListItem } from '@/types';
+
+export const readingList: ReadingListItem[] = [
+  // ============================================================================
+  // BOOKS
+  // ============================================================================
+  {
+    id: 'book-1',
+    title: 'War Against All Puerto Ricans: Revolution and Terror in America\'s Colony',
+    author: 'Nelson A. Denis',
+    year: 2015,
+    type: 'book',
+    description: 'A gripping account of the Puerto Rican Nationalist Party uprising of 1950 and the violent suppression that followed. Denis explores the little-known history of U.S.-Puerto Rico relations through the lens of the Nationalist movement and its leader, Pedro Albizu Campos.',
+    url: 'https://www.nelsonadenis.com/books',
+    affiliateUrl: 'https://www.amazon.com/dp/1568585012',
+    coverImage: '/images/books/war-against-all-puerto-ricans.jpg',
+    tags: ['Nationalist Party', 'Pedro Albizu Campos', '1950s', 'Independence Movement', 'Colonialism'],
+  },
+  {
+    id: 'book-2',
+    title: 'Puerto Rico: What Everyone Needs to Know',
+    author: 'Jorge Duany',
+    year: 2017,
+    type: 'book',
+    description: 'A comprehensive and accessible introduction to Puerto Rico\'s history, culture, politics, and current challenges. Duany provides balanced analysis of the island\'s complex relationship with the United States and the ongoing status debate.',
+    url: 'https://global.oup.com/academic/product/puerto-rico-9780190648701',
+    affiliateUrl: 'https://www.amazon.com/dp/0190648707',
+    coverImage: '/images/books/puerto-rico-duany.jpg',
+    tags: ['Overview', 'Political Status', 'Culture', 'Economy', 'Migration'],
+  },
+  {
+    id: 'book-3',
+    title: 'The History of Puerto Rico: From Spanish Colony to American Territory',
+    author: 'Lisa Pierce Flores',
+    year: 2022,
+    type: 'book',
+    description: 'A thorough historical survey from pre-Columbian times to the present, with particular attention to the 1898 transition and its long-term consequences. Flores examines how Puerto Rico\'s colonial past continues to shape its present.',
+    url: 'https://www.abcdrdus.com/',
+    affiliateUrl: 'https://www.amazon.com/dp/B09XXXXXXX',
+    coverImage: '/images/books/history-puerto-rico-flores.jpg',
+    tags: ['General History', 'Spanish Colonial Period', '1898', '20th Century'],
+  },
+  {
+    id: 'book-4',
+    title: 'Down These Mean Streets',
+    author: 'Piri Thomas',
+    year: 1967,
+    type: 'book',
+    description: 'A classic autobiographical novel about growing up Puerto Rican in Spanish Harlem. Thomas\'s raw, poetic account of poverty, racism, identity, and survival became a foundational text of the Nuyorican Movement and Latino literature.',
+    url: 'https://www.vintagebooks.com/',
+    affiliateUrl: 'https://www.amazon.com/dp/0679781428',
+    coverImage: '/images/books/down-these-mean-streets.jpg',
+    tags: ['Nuyorican', 'Memoir', 'Harlem', 'Identity', 'Latino Literature'],
+  },
+  {
+    id: 'book-5',
+    title: 'The Labyrinth of Solitude: The Other Mexico, Return to the Labyrinth of Solitude, Mexico and the United States, The Philanthropic Ogre',
+    author: 'Octavio Paz',
+    year: 1950,
+    type: 'book',
+    description: 'While focused on Mexico, Nobel laureate Octavio Paz\'s essays on Mexican identity and the relationship with the United States provide essential context for understanding Puerto Rico\'s colonial experience and the psychology of dependency.',
+    url: 'https://www.groveatlantic.com/',
+    affiliateUrl: 'https://www.amazon.com/dp/0802150427',
+    coverImage: '/images/books/labyrinth-solitude.jpg',
+    tags: ['Colonialism', 'Identity', 'Latin American Studies', 'Cultural Analysis'],
+  },
+  {
+    id: 'book-6',
+    title: 'How to Hide an Empire: A History of the Greater United States',
+    author: 'Daniel Immerwahr',
+    year: 2019,
+    description: 'A groundbreaking history of the United States\' overseas territories, including Puerto Rico, Guam, and the Philippines. Immerwahr reveals how territorial empire has shaped American history and why these possessions are often forgotten in national narratives.',
+    url: 'https://www.danielimmerwahr.com/',
+    affiliateUrl: 'https://www.amazon.com/dp/0374172145',
+    coverImage: '/images/books/hide-empire.jpg',
+    tags: ['U.S. Empire', 'Territories', 'Colonialism', 'American History'],
+    type: 'book',
+  },
+  {
+    id: 'book-7',
+    title: 'The Cry of the People: The Untold Story of the People of Puerto Rico',
+    author: 'Clarence Senior',
+    year: 1961,
+    type: 'book',
+    description: 'A sociological study of Puerto Rico during the early Commonwealth period, examining the social and economic transformations of the 1950s. Senior provides insight into Operation Bootstrap and its effects on Puerto Rican society.',
+    url: 'https://monthlyreview.org/',
+    affiliateUrl: 'https://www.amazon.com/dp/B0007E4J5K',
+    coverImage: '/images/books/cry-of-the-people.jpg',
+    tags: ['Sociology', 'Operation Bootstrap', '1950s', 'Migration'],
+  },
+  {
+    id: 'book-8',
+    title: 'Divided Borders: Essays on Puerto Rican Identity',
+    author: 'Juan Flores',
+    year: 1993,
+    type: 'book',
+    description: 'A collection of essays exploring Puerto Rican identity in the diaspora, the cultural politics of the Nuyorican experience, and the complex relationships between island and mainland Puerto Ricans. Flores was a leading scholar of Puerto Rican studies.',
+    url: 'https://www.houstonendowment.org/',
+    affiliateUrl: 'https://www.amazon.com/dp/0934770965',
+    coverImage: '/images/books/divided-borders.jpg',
+    tags: ['Identity', 'Nuyorican', 'Diaspora', 'Cultural Studies'],
+  },
+  {
+    id: 'book-9',
+    title: 'The Debt Trap: How Leverage Impacts Private-Equity Performance',
+    author: 'Sebastian C. Ment',
+    year: 2020,
+    type: 'book',
+    description: 'While focused on private equity, this book provides essential context for understanding how debt structures affect economies and governments. Relevant to understanding Puerto Rico\'s debt crisis and the mechanisms that led to unsustainable borrowing.',
+    url: 'https://www.palgrave.com/',
+    affiliateUrl: 'https://www.amazon.com/dp/3030449958',
+    coverImage: '/images/books/debt-trap.jpg',
+    tags: ['Economics', 'Debt', 'Financial Crisis', 'Policy'],
+  },
+  {
+    id: 'book-10',
+    title: 'Aftershocks of Disaster: Puerto Rico Before and After the Storm',
+    author: 'Yarimar Bonilla and Marisol LeBrón (Editors)',
+    year: 2019,
+    type: 'book',
+    description: 'A collection of essays examining Hurricane Maria and its aftermath through multiple lenses: climate change, colonialism, migration, and political economy. Essential reading for understanding the 2017 disaster and its long-term effects.',
+    url: 'https://www.haymarketbooks.org/',
+    affiliateUrl: 'https://www.amazon.com/dp/1608463586',
+    coverImage: '/images/books/aftershocks-disaster.jpg',
+    tags: ['Hurricane Maria', '2017', 'Climate Change', 'Disaster Response', 'Colonialism'],
+  },
+
+  // ============================================================================
+  // DOCUMENTARIES
+  // ============================================================================
+  {
+    id: 'doc-1',
+    title: 'The Battle of Vieques',
+    author: 'María Falcón',
+    year: 2001,
+    type: 'documentary',
+    description: 'Documentary about the successful campaign to end U.S. Navy bombing exercises on the Puerto Rican island of Vieques. The decades-long struggle united Puerto Ricans across political lines and demonstrated the power of civil disobedience.',
+    url: 'https://www.pbs.org/',
+    affiliateUrl: 'https://www.amazon.com/gp/video/',
+    coverImage: '/images/documentaries/battle-vieques.jpg',
+    tags: ['Vieques', 'Navy', 'Protests', 'Environmental Justice', 'Civil Disobedience'],
+  },
+  {
+    id: 'doc-2',
+    title: 'Yo Soy Boricua, Pa\'que Tú Lo Sepas! (I\'m Boricua, Just So You Know!)',
+    author: 'Liz Garbus',
+    year: 2006,
+    type: 'documentary',
+    description: 'Rosie Perez explores Puerto Rican history and identity, from the Taino past to the Nuyorican present. The documentary examines the complex relationship between Puerto Ricans and the United States, featuring historical footage and personal stories.',
+    url: 'https://www.ifccenter.com/',
+    affiliateUrl: 'https://www.amazon.com/gp/video/',
+    coverImage: '/images/documentaries/yo-soy-boricua.jpg',
+    tags: ['Identity', 'Nuyorican', 'History', 'Culture', 'Rosie Perez'],
+  },
+  {
+    id: 'doc-3',
+    title: 'The Last Colony',
+    author: 'Juan Agustín Márquez',
+    year: 2015,
+    type: 'documentary',
+    description: 'An in-depth examination of Puerto Rico\'s political status debate, featuring interviews with political leaders, scholars, and ordinary citizens. The documentary explores why Puerto Rico remains a territory and what the future might hold.',
+    url: 'https://www.thelastcolonyfilm.com/',
+    affiliateUrl: 'https://www.amazon.com/gp/video/',
+    coverImage: '/images/documentaries/last-colony.jpg',
+    tags: ['Political Status', 'Plebiscites', 'Statehood', 'Independence', 'Commonwealth'],
+  },
+  {
+    id: 'doc-4',
+    title: 'Ricky Renuncia: The Protests that Changed Puerto Rico',
+    author: 'Various Filmmakers',
+    year: 2020,
+    type: 'documentary',
+    description: 'Documentary about the 2019 protests that forced Governor Ricardo Rosselló to resign. Captures the energy, creativity, and determination of the Puerto Rican people during this historic moment of civic mobilization.',
+    url: 'https://www.hbo.com/',
+    affiliateUrl: 'https://www.hbomax.com/',
+    coverImage: '/images/documentaries/ricky-renuncia.jpg',
+    tags: ['2019 Protests', 'Ricky Renuncia', 'Civic Mobilization', 'Corruption'],
+  },
+  {
+    id: 'doc-5',
+    title: 'The Puerto Rican Day Parade: A Documentary',
+    author: 'PBS',
+    year: 2018,
+    type: 'documentary',
+    description: 'Explores the history and significance of the National Puerto Rican Day Parade in New York City, examining how this annual celebration reflects the evolution of Puerto Rican identity and political consciousness in the diaspora.',
+    url: 'https://www.pbs.org/',
+    affiliateUrl: 'https://www.pbs.org/show/',
+    coverImage: '/images/documentaries/pr-day-parade.jpg',
+    tags: ['Diaspora', 'Nuyorican', 'Culture', 'Identity', 'New York'],
+  },
+  {
+    id: 'doc-6',
+    title: 'Bravo, Puerto Rico!',
+    author: 'CBS News',
+    year: 1962,
+    type: 'documentary',
+    description: 'A historical documentary from the early Commonwealth period, showcasing Operation Bootstrap\'s successes. While dated and promotional in tone, it provides valuable insight into how Puerto Rico\'s modernization was presented to American audiences.',
+    url: 'https://www.cbsnews.com/',
+    affiliateUrl: '',
+    coverImage: '/images/documentaries/bravo-puerto-rico.jpg',
+    tags: ['Operation Bootstrap', '1960s', 'Modernization', 'Historical'],
+  },
+
+  // ============================================================================
+  // COURSES
+  // ============================================================================
+  {
+    id: 'course-1',
+    title: 'Puerto Rican History and Culture',
+    author: 'CUNY School of Professional Studies',
+    year: 2024,
+    type: 'course',
+    description: 'Comprehensive online course covering Puerto Rican history from pre-Columbian times to the present, with emphasis on the 1898 transition, migration, and contemporary issues. Offered through the Center for Puerto Rican Studies (CENTRO).',
+    url: 'https://www.cuny.edu/',
+    affiliateUrl: '',
+    coverImage: '/images/courses/cuny-pr-course.jpg',
+    tags: ['Academic', 'History', 'Culture', 'Migration', 'Online Learning'],
+  },
+  {
+    id: 'course-2',
+    title: 'The History of the Caribbean, 1492-Present',
+    author: 'edX / University of the West Indies',
+    year: 2024,
+    type: 'course',
+    description: 'Broader Caribbean context course that includes Puerto Rico within the regional history of colonialism, slavery, independence movements, and contemporary challenges. Provides essential comparative perspective.',
+    url: 'https://www.edx.org/',
+    affiliateUrl: 'https://www.edx.org/learn/history',
+    coverImage: '/images/courses/caribbean-history.jpg',
+    tags: ['Caribbean', 'Colonialism', 'Comparative History', 'Online Learning'],
+  },
+  {
+    id: 'course-3',
+    title: 'U.S. Territories and Empire',
+    author: 'Coursera / University of Michigan',
+    year: 2024,
+    type: 'course',
+    description: 'Examines the history of U.S. territorial expansion and governance, including Puerto Rico, Guam, the Philippines, and American Samoa. Explores the constitutional and political questions raised by territorial empire.',
+    url: 'https://www.coursera.org/',
+    affiliateUrl: 'https://www.coursera.org/browse/history',
+    coverImage: '/images/courses/us-territories.jpg',
+    tags: ['U.S. Empire', 'Territories', 'Colonialism', 'Constitutional Law'],
+  },
+  {
+    id: 'course-4',
+    title: 'Latinx Studies: An Introduction',
+    author: 'Harvard Extension School',
+    year: 2024,
+    type: 'course',
+    description: 'Introduction to Latinx studies with significant attention to Puerto Rican history, migration, and culture within the broader context of Latino/a experiences in the United States.',
+    url: 'https://extension.harvard.edu/',
+    affiliateUrl: '',
+    coverImage: '/images/courses/latinx-studies.jpg',
+    tags: ['Latinx Studies', 'Puerto Rican Studies', 'Diaspora', 'Identity'],
+  },
+  {
+    id: 'course-5',
+    title: 'Disaster Response and Recovery in the Caribbean',
+    author: 'University of Puerto Rico',
+    year: 2024,
+    type: 'course',
+    description: 'Focuses on hurricane preparedness, response, and recovery, using Hurricane Maria as a case study. Examines the intersection of natural disasters, colonialism, and climate change in Puerto Rico.',
+    url: 'https://www.upr.edu/',
+    affiliateUrl: '',
+    coverImage: '/images/courses/disaster-response.jpg',
+    tags: ['Hurricane Maria', 'Climate Change', 'Disaster Response', 'Caribbean'],
+  },
+
+  // ============================================================================
+  // ARTICLES
+  // ============================================================================
+  {
+    id: 'article-1',
+    title: 'The Puerto Rico Constitution: A Unique Territorial Framework',
+    author: 'State Court Report',
+    year: 2025,
+    type: 'article',
+    description: 'Legal analysis of Puerto Rico\'s 1952 constitution and its place within the U.S. constitutional framework. Examines the "compact" theory and its limitations.',
+    url: 'https://statecourtreport.org/our-work/analysis-opinion/puerto-rico-constitution-unique-territorial-framework',
+    affiliateUrl: '',
+    coverImage: '/images/articles/pr-constitution.jpg',
+    tags: ['Constitution', 'Legal Analysis', 'Commonwealth', 'Compact Theory'],
+  },
+  {
+    id: 'article-2',
+    title: 'PROMESA: A Failed Colonial Experiment?',
+    author: 'Center for a New Economy',
+    year: 2021,
+    type: 'article',
+    description: 'Critical analysis of the PROMESA legislation and its effects on Puerto Rico\'s governance and economy. Argues that PROMESA represents a continuation of colonial control.',
+    url: 'https://grupocne.org/wp-content/uploads/2021/06/2021.06.29-PROMESA-A-Failed-Colonial-Experiment.pdf',
+    affiliateUrl: '',
+    coverImage: '/images/articles/promesa-cne.jpg',
+    tags: ['PROMESA', 'Debt Crisis', 'Colonialism', 'Economic Policy'],
+  },
+  {
+    id: 'article-3',
+    title: 'Puerto Rico\'s Plebiscites: A History',
+    author: 'Puerto Rico Report',
+    year: 2024,
+    type: 'article',
+    description: 'Comprehensive overview of all seven political status plebiscites held in Puerto Rico since 1967, with analysis of results and trends.',
+    url: 'https://puertoricoreport.com/puerto-ricos-plebiscites/',
+    affiliateUrl: '',
+    coverImage: '/images/articles/plebiscites-history.jpg',
+    tags: ['Plebiscites', 'Political Status', 'Statehood', 'Independence'],
+  },
+  {
+    id: 'article-4',
+    title: 'How Congress Shaped Puerto Rico\'s Status and Struggle',
+    author: 'Northeastern University',
+    year: 2024,
+    type: 'article',
+    description: 'Research examining how congressional actions, including Section 936 repeal and PROMESA, have shaped Puerto Rico\'s economic and political trajectory.',
+    url: 'https://news.northeastern.edu/2025/10/27/perception-of-puerto-ricans-after-the-cold-war-research/',
+    affiliateUrl: '',
+    coverImage: '/images/articles/congress-pr.jpg',
+    tags: ['Congress', 'Federal Policy', 'Section 936', 'PROMESA'],
+  },
+];
+
+export const books = readingList.filter(item => item.type === 'book');
+export const documentaries = readingList.filter(item => item.type === 'documentary');
+export const courses = readingList.filter(item => item.type === 'course');
+export const articles = readingList.filter(item => item.type === 'article');
+
+export function getReadingItemById(id: string) {
+  return readingList.find(item => item.id === id);
+}
+
+export function getReadingListByTag(tag: string) {
+  return readingList.filter(item => item.tags.includes(tag));
+}
+
+export function getReadingListByType(type: 'book' | 'documentary' | 'course' | 'article') {
+  return readingList.filter(item => item.type === type);
+}
+
+export const allTags = Array.from(new Set(readingList.flatMap(item => item.tags))).sort();
